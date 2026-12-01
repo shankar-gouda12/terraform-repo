@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive variables
+*.tfvars
+*.tfvars.json
+
+# AWS credentials
+.aws/
+credentials
+config
+
+# Environment files
+.env
+.env.*
+
+# Editor
+.vscode/
